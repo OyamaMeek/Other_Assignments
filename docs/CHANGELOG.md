@@ -121,6 +121,6 @@
   - `docs/CHANGELOG.md` (+22 / -0)
   - 工作区持久记录：`memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md` 保留原有未跟踪状态。
 
-- **Git 提交**：待提交
+- **Git 提交**：`b3a1473 docs: complete Du Fu Qiuxing course paper in HY`，已推送至 `origin/main`。
 
 ---
