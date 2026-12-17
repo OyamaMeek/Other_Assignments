@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>颐居 · 一室一厅适老住宅设计</title>
+  <link rel="icon" href="data:,">
+  <style>/*STYLE*/</style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 17 20 5l15 12v17H5zM12 34V20l8-6 8 6v14M20 34v-9"/></svg>
+      <h1>颐居</h1><span>适老住宅设计</span>
+    </div>
+    <div class="meta"><span>一室一厅</span><b>约 55 ㎡</b></div>
+    <div class="segment" aria-label="照明模式" role="group">
+      <button id="day" data-icon="sun">日间</button>
+      <button id="night" data-icon="moon">夜间</button>
+    </div>
+  </header>
+  <main>
+    <section class="viewer" aria-label="交互户型">
+      <div class="toolbar">
+        <div class="segment" role="group" aria-label="观察角度">
+          <button id="iso" data-icon="cube">三维图</button>
+          <button id="plan" data-icon="plan">平面图</button>
+        </div>
+        <div class="layers">
+          <button id="route" data-icon="route">动线</button>
+          <button id="labels" data-icon="pin">标注</button>
+        </div>
+      </div>
+      <div id="stage">
+        <canvas tabindex="0" aria-label="适老住宅模型。方向键旋转，加减键缩放，Esc 复位。"></canvas>
+        <div id="pins"></div>
+        <div id="dimensions" hidden><span>8.60 m</span><span>6.40 m</span></div>
+        <p id="error" role="alert" hidden>三维模型需要 WebGL 2，请开启浏览器硬件加速后刷新页面。</p>
+      </div>
+      <div class="foot">
+        <div id="legend">
+          <span><i class="line"></i><em>无障碍动线</em></span>
+          <span><i class="circle"></i>回转区 Ø 1.50 m</span>
+          <span><i class="hatch"></i>床侧转移区</span>
+        </div>
+        <div class="tools">
+          <button id="minus" aria-label="缩小" title="缩小" data-icon="minus"></button>
+          <button id="plus" aria-label="放大" title="放大" data-icon="plus"></button>
+          <button id="reset" aria-label="复位" title="复位 (Esc)" data-icon="reset"></button>
+        </div>
+      </div>
+      <p id="hint">拖动旋转 · 滚轮缩放 · 点击空间标注查看设计</p>
+    </section>
+    <aside>
+      <h2><span data-icon="compass"></span>空间导览</h2>
+      <nav aria-label="选择空间"></nav>
+      <article aria-live="polite"></article>
+      <footer>概念方案，图示尺寸需结合使用者和现场条件复核。<br><a href="https://www.gov.cn/lianbo/bumen/202305/P020230531277245356328.pdf" target="_blank" rel="noopener">《城市居家适老化改造指导手册》↗</a></footer>
+    </aside>
+  </main>
+  <script>/*SCRIPT*/</script>
+</body>
+</html>

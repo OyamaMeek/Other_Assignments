@@ -84,3 +84,22 @@
 - **Git 提交**：`f2a3378 docs: complete VAT credit refund literature review and matrix in CJY`。
 
 ---
+
+## [2026-12-17 11:15] 一室一厅适老住宅交互导览
+
+- **需求/问题描述**：
+  > 在 CYT/261217 展示玄关、餐厨、起居、卧室、无障碍卫浴，说明轮椅通行、回转、床边转移、坐浴和夜间照明。
+
+- **实际实现的功能与改动**：
+  - 参照用户提供的样板间尺度，制作约 55 ㎡ 的三维模型，可切换顶视平面、日夜动线与空间解说。离线入口为 `index.html`。
+  - 模型四项几何测试通过，覆盖地面标高、三个直径 1.50 米回转区、床侧 1.20 × 1.50 米转移区及通行净宽。构建和 JavaScript 语法检查通过。
+  - Chrome 断网测试通过，覆盖 320、390、768、1024、1440 像素宽度、标注布局、视图切换、五区解说、日夜、旋转、缩放、复位和键盘操作。未截图，未做施工规范审查。
+
+- **涉及文件**：
+  - `CYT/261217/` 下的 `index.html`、`page.html`、`style.css`、`app.js`、`guide.js`、`home.js`、`overlay.js`。
+  - 同目录的 `build.js`、`package.json`、`package-lock.json`、`.gitignore`、`geometry.test.js`、`browser.test.js`。
+  - `docs/CHANGELOG.md`。工作区 `memory/` 记录保留原有未跟踪状态。
+
+- **Git 提交**：待提交。
+
+---
