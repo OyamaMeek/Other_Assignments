@@ -100,6 +100,6 @@
   - 同目录的 `build.js`、`package.json`、`package-lock.json`、`.gitignore`、`geometry.test.js`、`browser.test.js`。
   - `docs/CHANGELOG.md`。工作区 `memory/` 记录保留原有未跟踪状态。
 
-- **Git 提交**：待提交。
+- **Git 提交**：`48edf5c feat: add offline interactive age-friendly apartment tour`，已推送至 `origin/main`。
 
 ---
